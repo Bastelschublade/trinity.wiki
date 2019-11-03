@@ -1,2 +1,2 @@
 [Dialoge](Dialoge)
-[Dialoge JSON](Dialoge JSON)
+[Dialog JSON](Dialog-JSON)
