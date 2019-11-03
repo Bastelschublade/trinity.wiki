@@ -18,9 +18,8 @@ Der Inhalt eines views ist wiederum ein dictionary, das mindestens die Schlüsse
 6. `"provide_item":{<item_id>:<amount>}` Was dem Spieler genommen wird, wenn Antwort geklickt wird.
 7. `"can_provide_item":{<item_id>:<amount>}` Abk für `provide_item` gekoppelt mit `condition -> has_item`
 8. `"receive_skill":{<skill_id>:<amount>}` ...
-9. `"gain_rep": 5` Ruf beim NPC erhöht zB um 5
-10. `"loose_rep": 4` Ruf bei dem NPC verloren. zB 4
-11. `"exit": true` Dialog wird geschlossen.
+9. `"reputation": 5` Ruf beim NPC erhöht zB um 5 (negativ zum verlieren)
+10. `"exit": true` Dialog wird geschlossen.
 
 ## Bedingungen
 
