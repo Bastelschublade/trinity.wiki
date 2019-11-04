@@ -1,0 +1,1 @@
+Vlt. ein paar medieval sound samples mit denen man musik komponieren und dann selbst spielen kann? als minigame im spiel?
