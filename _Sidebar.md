@@ -1,2 +1,6 @@
+* [NPCs](NPC)
+* * [JSON Datei](NPC-JSON)
 * [Dialoge](Dialoge)
-* * [Dialog JSON](Dialog-JSON)
+* * [JSON Datei](Dialog-JSON)
+* [Story](Story)
+* [Items](Items)
