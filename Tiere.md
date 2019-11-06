@@ -26,3 +26,11 @@ Die `Animal` Klasse bringt bereits einige Basisfunktionen (zB umherstreunern) f√
 * Fuchs `Fox`
 * Wolf `Wolf` \*
 
+\* Probleme mit den Animationen. Bones/Blender/Export fixen
+
+## Noch nicht implementiert
+* Adler `Eagle`
+* Piranha `Piranha`
+* Wal `Whale`
+* Bird `Bird`
+* Weitere Wasser- und Lufttiere
