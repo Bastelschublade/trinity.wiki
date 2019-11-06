@@ -8,8 +8,8 @@ Die `Animal` Klasse bringt bereits einige Basisfunktionen (zB umherstreunern) f�
 * Facing in Z Richtung
 * Hitbox Unterkante etwa y=0
 * `AnimationPlayer` im RootNode
-* Animationen: `Idle`*, `Walk`*, `Death`
-* Optional: `Run`*, `Eat`, `GetHit`
+* Animationen: `Idle`\*, `Walk`\*, `Death`
+* Optional: `Run`\*, `Eat`, `GetHit`
 * Optional: Sound Samples
 
 Mit Sternchen makierte Animationen sollten auf Loop gestellt werden. `Idle` kann außerdem als default gesetzt werden, falls das Tier nicht gescripted ist. Weiter Funktionalitäten die tierspezifisch sind, zum Beispiel Bellen eines Hundes, können duch eigene Scripte bzw. Subklassen ergänzt werden.
