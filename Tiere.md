@@ -11,13 +11,18 @@ Die `Animal` Klasse bringt bereits einige Basisfunktionen (zB umherstreunern) f�
 * Animationen: `Idle`\*, `Walk`\*, `Death`
 * Optional: `Run`\*, `Eat`, `GetHit`
 * Optional: Sound Samples
-
-Mit Sternchen makierte Animationen sollten auf Loop gestellt werden. `Idle` kann außerdem als default gesetzt werden, falls das Tier nicht gescripted ist. Weiter Funktionalitäten die tierspezifisch sind, zum Beispiel Bellen eines Hundes, können duch eigene Scripte bzw. Subklassen ergänzt werden.
+\* Animationen sollten auf Loop gestellt werden. `Idle` kann außerdem als default gesetzt werden, falls das Tier nicht gescripted ist. Weiter Funktionalitäten die tierspezifisch sind, zum Beispiel Bellen eines Hundes, können duch eigene Scripte bzw. Subklassen ergänzt werden.
 
 ## Liste
 * Kuh `Cow`
 * Pferd `Horse`
+* Schaaf `Sheep`
 * Huhn `Chick`
 * Zebra `Zebra`
 * Lama `Lama`
 * Mops `Pug`
+* Hund `Dog` \*
+* Katze `Cat` \*
+* Fuchs `Fox`
+* Wolf `Wolf` \*
+
