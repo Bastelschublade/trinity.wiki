@@ -17,4 +17,7 @@ Mit Sternchen makierte Animationen sollten auf Loop gestellt werden. `Idle` kann
 ## Liste
 * Kuh `Cow`
 * Pferd `Horse`
-* 
+* Huhn `Chick`
+* Zebra `Zebra`
+* Lama `Lama`
+* Mops `Pug`
