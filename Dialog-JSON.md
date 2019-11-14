@@ -12,7 +12,7 @@ Der Inhalt eines views ist wiederum ein dictionary, das mindestens die Schlüsse
 
 1. `"view": "1"` Der Schlüssel des views zu dem gesprungen wird.
 2. `"review": "1"` Der view, der Angezeigt wird, wenn der Dialog das nächste mal begonnen wird.
-3. `"condition": [{<cond>:<val>}]` Bedingungen die Erfüllt sein müssen damit diese Antwort möglich ist (nächstes Kapitel über mögliche Bedingungen).
+3. `"condition": {<cond>:<val>}` Bedingungen die Erfüllt sein müssen damit diese Antwort möglich ist (nächstes Kapitel über mögliche Bedingungen).
 4. `"show_disabled": false` Ob Antwort dargestellt werden soll, wenn Bedingung nicht erfüllt ist (grau und nicht klickbar)
 5. `"receive_item":{<item_id>:<amount>}` Was der Spieler bekommt, wenn diese Antwort geklickt wird.
 6. `"provide_item":{<item_id>:<amount>}` Was dem Spieler genommen wird, wenn Antwort geklickt wird.
@@ -20,16 +20,26 @@ Der Inhalt eines views ist wiederum ein dictionary, das mindestens die Schlüsse
 8. `"receive_skill":{<skill_id>:<amount>}` ...
 9. `"reputation": 5` Ruf beim NPC erhöht zB um 5 (negativ zum verlieren)
 10. `"exit": true` Dialog wird geschlossen.
+11. `"set_flag"`: "quest1324done"
+12. `"remove_flag"`: "quest1324done"
+13. `"set_kill_counter"`: {"name":<id/name>, "target": <target>, "number": <number>}, 
+
 
 ## Bedingungen
 
-Die Bedingungen sind extra etwas komplexer und dafür nochmal als Unterkapitel beschrieben. Der Grund dafür ist die Freiheit dynamische Dialoge erstellen zu können und zum Beispiel Quests nur durch Dialoge zu erstellen.
-Die Bedingungen werden in einer Liste aus Lexika (Dictionaries) angegeben `"condition": [ {c1:v1, c2:v2}, {c3:v3}]`. Dabei sind die listen items durch ein und/oder verknüpft und die einzelnen lexika durch ein und: Das bedeutet innerhalb der `{ }` muss alles erfüllt sein, damit dieser Teil der Bedingung erfüllt ist. Es reicht aber wenn eine der Teilbedinungen innerhalb der `[ ]` erfüllt ist. In diesem Fall müssten entweder c1 UND c2 erfüllt sein oder (unabhängig von c1 und c2) c3 ist erfüllt. Einfache Bedingungen können einfach als `[{<bedingung>: <wert>}]` geschrieben werden. Der Ruf bei einer Person ist sowas wie der Progress bei sehr langen Charakteren, um nach und nach neuen Content und Quests frei zu schalten. (Vgl Rufsystem)
+Die Bedingungen sind extra etwas komplexer und dafür nochmal als Unterkapitel beschrieben. Der Grund dafür ist die Möglichkeit mehrere Bedingungen mit einer beliebigen Logik verknüpfen zu können um so mit einfachen Mitteln dynamische und interaktive Dialoge erstellen zu können. Dies ist wichtig um Spiellogik in Dialoge zu verpacken, bespielsweise für Quests bzw. Questreihen.
+Die Bedingungen werden in einem Dictionary angegeben `"condition": {c1:v1, c2:v2, c3:v3}`. Dabei können Einzelbedingungen `c` aus der unten stehenden Liste gewählt werden. Bei mehr als einer Bedingung, müssen ALLE dieser Einzelbedingungen erfüllt sein, damit die `"condition"` als erfüllt gilt. Möchte man, dass nicht ALLE sondern nur mindestens eine (ODER) der Einzelbedingungen erfüllt ist, kann dies durch `{"logic": "or"}` (default ist `"logic": "and"}` erreicht werden. Ebenfalls besonders ist der Schlüssel `{"condition": {...} }`, der ein weitere Untergruppe von Bedingungen (Einzel-Einzel-Bedingungen) einleitet, die wiederum eine andere `"logic"` haben können. Durch die beliebig tiefe Verschachatelung können komplexe Bedingungen realisiert werden.  
+
+Der Ruf bei einer Person ist sowas wie der Progress bei sehr langen Charakteren, um nach und nach neuen Content und Quests frei zu schalten. (Vgl Rufsystem TODO: falsche seite)
 
 1. `"rep_min": 22`
 2. `"rep_max": 12`
 3. `"has_item": {<item_id>:<amount>}`
 4. `"hp_min": 13`
 5. `"hp_max": 20`
+7. `"has_flag"`: "quest1324done"
+8. `"has_killed": <kill_counter_name/id>
 
-TODO: custom data im NPC/Spieler speichern, die durch dialoge erstellt und durch trigger im spiel verändert werden können.. zB killcounter etc..
+
+TODO: custom data im NPC/Spieler speichern, die durch dialoge erstellt und durch trigger im spiel verändert werden können.. zB killcounter etc.. 
+TODO: Flags können einfache boolsche bedingungen für spätere/andere dialoge zwischenspeichern, aber keine strukturierten daten. Außerdem sind diese nicht mit dem Spiel (nur mit anderen dialogen) verknüpft.
