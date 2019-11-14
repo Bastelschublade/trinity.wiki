@@ -23,7 +23,7 @@ Der Inhalt eines views ist wiederum ein dictionary, das mindestens die Schlüsse
 11. `"set_flag"`: "quest1324done"
 12. `"remove_flag"`: "quest1324done"
 13. `"set_kill_counter"`: {"name":<id/name>, "target": <target>, "number": <number>}, 
-14. `"notify": <Notification Text>
+14. `"notify": <Notification Text>` Text wird mittig oben für eine sekunde angezeigt.
 
 
 ## Bedingungen
