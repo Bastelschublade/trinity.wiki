@@ -29,7 +29,9 @@
 ## Eventuell nachträglich
 * Dialoge/Story: Schilder, Zettel, Bücher
 * Talente: schleichen, schwimmen, handwerk etc.. 
-* 
+* Handy game
+* Koop version
+* Mod tools
 
 ## Mögliche "Berufsfelder"
 Das ist eher ein Brainstorm für stil und feeling dass die bereiche bringen, das ist nicht als todo liste zu sehen.
