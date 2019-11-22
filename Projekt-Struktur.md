@@ -31,4 +31,5 @@ Die Ordnerstruktur soll im wesentlichen inhaltlich sein. Für Scripte, sollte de
       | - environment (Untergrund, Hemisphere..)
   | - gamesaves (comming)
   | - docs (meta)
+  | - export (Ausführbare Spielversionen)
 ```
