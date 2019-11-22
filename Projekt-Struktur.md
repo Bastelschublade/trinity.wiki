@@ -28,6 +28,7 @@ Die Ordnerstruktur soll im wesentlichen inhaltlich sein. Für Scripte, sollte de
   | - scenes
       | - districts (Gebiete)
       | - dungeons
+      | - environment (Untergrund, Hemisphere..)
   | - gamesaves (comming)
   | - docs (meta)
 ```
