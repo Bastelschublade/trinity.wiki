@@ -9,3 +9,7 @@ Wenn genügend Items inplementiert sind und sich eine abschätzbare menge und st
 
 * `1` Kürbis
 * `2` Kürbislaterne
+
+# Neue Item Struktur
+Items werden als scenen gespeichert, der root node ist dabei vom typ item (extends node) und enthält informationen, die erforderlich sind. Die typen werden abgeschafft und durch child notes der entsprechenden typen realisiert, da ansonsten mehrfach vereerbungen zu probleme führen können. zB wenn man eine leere flashe sowohl als waffe aber auch als tool oder für eine quest verwenden will. Oder eine Karotte sowohl ein seed als auch essen ist.
+Die IDs werden durch einzigartige aber kompakte englishe namen ersetzt, dem `alias`.
