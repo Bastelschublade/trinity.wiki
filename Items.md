@@ -42,4 +42,10 @@ Das ist erstmal der quick and dirty weg den ich zur zeit verwende, später kann 
 
 ### 4. In die Datenbank eintragen
 ![metadata and db register](https://github.com/lukruh/trinity/blob/master/docs/tutorials/gif_add_to_itemdb.gif)
+
+### 5. Ins Spiel bringen
+Items die einfach rumliegen sollen, können per drag and drop oder durch den instance button (gif) der World.tscn hinzugefügt werden. Durch schritt 4 ist es aber auch möglich, die Items im Spiel zu generieren zB als Questbelohnungen oder beim Ernten von Pflanzen, dazu muss nur der `item_alias` im entsprechenden Feld (in der quest, loottabelle, pflanze ...) angegeben werden.
+![place item in world](https://github.com/lukruh/trinity/blob/master/docs/tutorials/gif_place_body.gif)
+Achtung: Durch einen ungelösten Bug, fallen kleine Objekte gerne mal durch die Map, das liegt an der Map nicht am Item und wird noch gefixt, bis dahin können items um sicher zu gehen auf Tischen oder anderen Objekten abgelegt werden.
+
 ### 5. Optional: Typ spezifische ergänzungen
