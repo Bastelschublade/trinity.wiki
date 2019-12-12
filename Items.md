@@ -25,10 +25,11 @@ Bisherige Typen:
 ## Itemliste:
 
 ## Items Erstellen:
-Die wesentlichen Schritte zur Erstellung eines nicht animierten Items werden im folgenden kurz Anhand eines Beispiels gezeigt:
+Die wesentlichen Schritte zur Erstellung eines nicht animierten Items werden im folgenden kurz Anhand eines Beispiels gezeigt. GGf. können Schritte übersprungen werden, wenn zB schon ein Modell vorliegt, oder sich das Item aus anderen bereits vorhandenen Assets zusammensetzt (zB Blumenstrauß oder Obstkiste):
 
 ### 1. Modellieren des Körpers
-### 3. Nach Godot importieren
-### 2. Erstellen des Icons
-### 3. In die Datenbank eintragen
-### 4. Optional: Typ spezifische ergänzungen
+![create simple object in blender](docs/tutorial/gif_create_dice.gif)
+### 2. Nach Godot importieren
+### 3. Erstellen des Icons
+### 4. In die Datenbank eintragen
+### 5. Optional: Typ spezifische ergänzungen
