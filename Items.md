@@ -24,3 +24,11 @@ Bisherige Typen:
 
 ## Itemliste:
 
+## Items Erstellen:
+Die wesentlichen Schritte zur Erstellung eines nicht animierten Items werden im folgenden kurz Anhand eines Beispiels gezeigt:
+
+### 1. Modellieren des Körpers
+### 3. Nach Godot importieren
+### 2. Erstellen des Icons
+### 3. In die Datenbank eintragen
+### 4. Optional: Typ spezifische ergänzungen
