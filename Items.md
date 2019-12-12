@@ -32,7 +32,7 @@ Die wesentlichen Schritte zur Erstellung eines nicht animierten Items werden im 
 ### 1. Modellieren des Körpers
 ![create simple object in blender](https://github.com/lukruh/trinity/blob/master/docs/tutorials/gif_create_dice.gif)
 Das ist kein Blender tutorial: Mit loopcuts die augen zu erzeugen ist natürlich nicht super elegant, aber es soll ja nur den Prozess veranschaulichen ;)
-Das Blender (v2.8+) plugin um direkt in godot scenen zu exportieren [gibt es hier](https://github.com/godotengine/godot-blender-exporter). Und kann ist sehr zu empfehlen!
+Das Blender (v2.8+) plugin um direkt in godot scenen zu exportieren [gibt es hier](https://github.com/godotengine/godot-blender-exporter). Und ist sehr zu empfehlen!
 
 ### 2. Nach Godot importieren
 ![create item body object in godot](https://github.com/lukruh/trinity/blob/master/docs/tutorials/gif_create_item_obj.gif)
