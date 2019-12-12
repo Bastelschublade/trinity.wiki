@@ -1,15 +1,26 @@
-Vorerst werden die Items von 1 an durchnummeriert. (0 ist ein leeres dummy item).
-Ein Item verfügt über eine ID `item_id` einen Namen `item_name` eine Kurzbeschreibung `item_desc` und ein Gewicht `item_weight` (kann 0 sein). Ob man das Item verkaufen kann (`item_sellable`) und wenn ja der Preis `item_value`. Der Verkaufspreis wird ausgehandelt (handel skill + ruf + random) und basiert auf dem wert des items. Außerdem ein 256x256 png icon `item_icon` (3d render transparenter hintergrund). 
+Das alte Item system (json) wurd durch eine Datenbank Scene ersetzt, um einfacher Itemdaten ändern und ergänzen zu können. Da Items auf unterschiedliche Weise im Spiel verwendet werden (inventar, text, tooltip, händler, in kisten, als physischer gegenstand...), sollten die Metadaten zu jedem Item zentral gesammelt und für jede Komponente (World, Safe, Inventar, Character, Combat) des Spiels zugängig sein: `Global.ItemDB`
 
-Items können subklassen haben, die weitere Eigenschaften mitbringen. zB `Food` mit der menge der rationen die sie beim zubereiten bringen.
+## Item Eigenschaften
+Die Datenbank enthält Nodes vom Typ `Item` welcher eine Reihe Eigenschaften bereitstellt, die für jedes Item gesetzt werden 'müssen':
 
-Wenn genügend Items inplementiert sind und sich eine abschätzbare menge und struktur herauskristalisiert, werden die Id's neu verteilt und vlt. ein spritesheet für die icons erstellt.
+* `item_name` Itemname, der für die Anzeige im Spiel verwendet wird (Tooltips, Quests usw..)
+* `item_alias` Itemname (Englisch, Einzigartig!, zusammengeschriebenundklein) der zur identifikation (anstelle einer id) des objekts und zum abfragen dessen eigenschaften verwendet wird. (nicht ingame sichtbar)
+* `item_price`
+* `item_body` Verweis auf die physische Komponente des Items (scene), wird zum generieren des items in der Welt (drop/spawn/equip) benötigt.
+* `item_icon` Verweis auf ein Bild, das zB im Inventar angezeigt wird. 256x256 transparenter hintergrund.
+* `item_sellable`  Yes/No
+* `item_stackable` bisher werden nur items die man stacken kann vom inventar benutzt
 
-## itemliste
+## Item Types
+Dem Item in der ItemDB können "Typen" als Unterpunkte hinzugefügt werden. Dies sind Klassen, die weitere Eigenschaften und Funktionalitäten bereitstellen. Beispielsweise ergänzt der Typ "Seed" das item um die möglichkeit es auf dem Feld anfplanzen zu können, benötigt dafür aber zustätzliche Informationen zB `seed_grow_time` und `seed_crop` als Verweise auf die Pflanze, die daraus entstehen soll.
+Einem Item können mehrere Typen untergeordnet werden, zB ist ein Kürbis sowohl `Food` als auch `Seed`. Die typen müssen nur zum Item hinzugefügt werden, die Implementierung ins Spiel (Buttons, Funktionen etc.) erfolgt automatisch.
 
-* `1` Kürbis
-* `2` Kürbislaterne
+Bisherige Typen:
+* `Seed`
+* `Food`
+* `Equip`
+* `Weapon`  ergänzt automatisch Equip (Vererbung)
+* `Quest` noch nicht implementiert
 
-# Neue Item Struktur
-Items werden als scenen gespeichert, der root node ist dabei vom typ item (extends node) und enthält informationen, die erforderlich sind. Die typen werden abgeschafft und durch child notes der entsprechenden typen realisiert, da ansonsten mehrfach vereerbungen zu probleme führen können. zB wenn man eine leere flashe sowohl als waffe aber auch als tool oder für eine quest verwenden will. Oder eine Karotte sowohl ein seed als auch essen ist.
-Die IDs werden durch einzigartige aber kompakte englishe namen ersetzt, dem `alias`.
+## Itemliste:
+
