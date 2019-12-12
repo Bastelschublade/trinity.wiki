@@ -28,8 +28,18 @@ Bisherige Typen:
 Die wesentlichen Schritte zur Erstellung eines nicht animierten Items werden im folgenden kurz Anhand eines Beispiels gezeigt. GGf. können Schritte übersprungen werden, wenn zB schon ein Modell vorliegt, oder sich das Item aus anderen bereits vorhandenen Assets zusammensetzt (zB Blumenstrauß oder Obstkiste):
 
 ### 1. Modellieren des Körpers
-![create simple object in blender](docs/tutorial/gif_create_dice.gif)
+![create simple object in blender](https://github.com/lukruh/trinity/blob/master/docs/tutorials/gif_create_dice.gif)
+Das ist kein Blender tutorial: Mit loopcuts die augen zu erzeugen ist natürlich nicht super elegant, aber es soll ja nur den Prozess veranschaulichen ;)
+Das Blender (v2.8+) plugin um direkt in godot scenen zu exportieren [gibt es hier](https://github.com/godotengine/godot-blender-exporter). Und kann ist sehr zu empfehlen!
+
 ### 2. Nach Godot importieren
+![create item body object in godot](https://github.com/lukruh/trinity/blob/master/docs/tutorials/gif_create_item_obj.gif)
+Da ich vergessen habe die default camera in blender zu löschen bzw. nicht zu exportieren, hab ich sie direkt verwendet um einen screenshot für den nächsten schritt zu erstellen. Über das [+] links oben kann auch eine eigene Kamera hinzugefügt werden, wenn noch nicht vorhanden (und danach wieder löschen!).
+
 ### 3. Erstellen des Icons
+![quick and dirty icon mit gimp](https://github.com/lukruh/trinity/blob/master/docs/tutorials/gif_image_icon.gif)
+Das ist erstmal der quick and dirty weg den ich zur zeit verwende, später kann dieser schritt vielleicht automatisiert werden, durch ein Script, das ein Bild des objectes rendert.
+
 ### 4. In die Datenbank eintragen
+![metadata and db register](https://github.com/lukruh/trinity/blob/master/docs/tutorials/gif_add_to_itemdb.gif)
 ### 5. Optional: Typ spezifische ergänzungen
