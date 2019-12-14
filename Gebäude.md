@@ -1,0 +1,1 @@
+Platzhalter, Anleitung zum erstellen/bearbeiten/einbinden von Gebäuden.
