@@ -4,10 +4,10 @@ Das alte Item system (json) wurd durch eine Datenbank Scene ersetzt, um einfache
 Die Datenbank enthält Nodes vom Typ `Item` welcher eine Reihe Eigenschaften bereitstellt, die für jedes Item gesetzt werden 'müssen':
 
 * `item_name` Itemname, der für die Anzeige im Spiel verwendet wird (Tooltips, Quests usw..)
-* `item_alias` Itemname (Englisch, Einzigartig!, zusammengeschriebenundklein) der zur identifikation (anstelle einer id) des objekts und zum abfragen dessen eigenschaften verwendet wird. (nicht ingame sichtbar)
+* `item_alias` Itemname (Englisch, Einzigartig!, zusammengeschriebenundklein) der zur identifikation (anstelle einer id) des objekts und zum abfragen dessen eigenschaften verwendet wird. (nicht ingame sichtbar) **UPDATE:** wird nun automatisch aus dem Nodenamen übernommen.
 * `item_price`
-* `item_body` Verweis auf die physische Komponente des Items (scene), wird zum generieren des items in der Welt (drop/spawn/equip) benötigt.
-* `item_icon` Verweis auf ein Bild, das zB im Inventar angezeigt wird. 256x256 transparenter hintergrund.
+* `item_body` Verweis auf die physische Komponente des Items (scene), wird zum generieren des items in der Welt (drop/spawn/equip) benötigt. **UPDATE:** wird nun automatisch aus dem Nodenamen erzeugt (items/bodies/<name>.tscn) oder auf default.
+* `item_icon` Verweis auf ein Bild, das zB im Inventar angezeigt wird. 256x256 transparenter hintergrund. **UPDATE:** wird nun automatisch aus dem Nodenamen erzeugt (items/icons/<name>.png) oder auf default.
 * `item_sellable`  Yes/No
 * `item_stackable` bisher werden nur items die man stacken kann vom inventar benutzt
 
@@ -28,6 +28,8 @@ cabbage, dice, key, pumpkinlantern, strawberry, wheat, carrot, oninon, sword, cl
 
 ## Items Erstellen:
 Die wesentlichen Schritte zur Erstellung eines nicht animierten Items werden im folgenden kurz Anhand eines Beispiels gezeigt. GGf. können Schritte übersprungen werden, wenn zB schon ein Modell vorliegt, oder sich das Item aus anderen bereits vorhandenen Assets zusammensetzt (zB Blumenstrauß oder Obstkiste):
+
+> **Anmerkung:** Das zuordnen der ItemBodies (3D) und ItemIcons (2D) zu den Items (Text) funktioniert jetzt automatisch, das erspart etwas Arbeit in Schritt 4, dafür haben sich die Pfade minimal geändert, die Dateinamen der der icons und bodies, müssen jetzt zum alias (eigenschaft vom body) sowie zum namen des nodes in der ItemDB passen. (selbsterklärend wenn man es sieht, aber abweichend von den Bildern unten)
 
 ### 1. Modellieren des Körpers
 ![create simple object in blender](https://github.com/lukruh/trinity/blob/master/docs/tutorials/gif_create_dice.gif)
