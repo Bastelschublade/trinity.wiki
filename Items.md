@@ -29,7 +29,7 @@ cabbage, dice, key, pumpkinlantern, strawberry, wheat, carrot, oninon, sword, cl
 ## Items Erstellen:
 Die wesentlichen Schritte zur Erstellung eines nicht animierten Items werden im folgenden kurz Anhand eines Beispiels gezeigt. GGf. können Schritte übersprungen werden, wenn zB schon ein Modell vorliegt, oder sich das Item aus anderen bereits vorhandenen Assets zusammensetzt (zB Blumenstrauß oder Obstkiste):
 
-> **Anmerkung:** Das zuordnen der ItemBodies (3D) und ItemIcons (2D) zu den Items (Text) funktioniert jetzt automatisch, das erspart etwas Arbeit in Schritt 4, dafür haben sich die Pfade minimal geändert, die Dateinamen der der icons und bodies, müssen jetzt zum alias (eigenschaft vom body) sowie zum namen des nodes in der ItemDB passen. (selbsterklärend wenn man es sieht, aber abweichend von den Bildern unten)
+> **Anmerkung:** Das zuordnen der ItemBodies (3D) und ItemIcons (2D) zu den Items (Text) funktioniert jetzt automatisch, das erspart etwas Arbeit in Schritt 4, dafür haben sich die Pfade minimal geändert, die Dateinamen der icons und bodies, müssen jetzt zum alias (eigenschaft vom body) sowie zum namen des nodes in der ItemDB passen. `items/dice/dice_icon.png` -> `items/icons/dice.png` (selbsterklärend wenn man es sieht, aber abweichend von den Bildern unten)
 
 ### 1. Modellieren des Körpers
 ![create simple object in blender](https://github.com/lukruh/trinity/blob/master/docs/tutorials/gif_create_dice.gif)
