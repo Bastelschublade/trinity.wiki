@@ -1,14 +1,16 @@
-Ein Teil Assets ist nicht selbst erstellt sondern basiert auf Arbeit von anderen Leuten. Generelle quellen für diese Assets sind:
+Fürs Prototyping und erste Tests, habe ich mich an einigen inspirierenden freien Assets bedient. Einige werden nach und nach ersetzt oder angepasst, andere bleiben vielleicht im fertigen Spiel. Als Grundstock dienen die Kenney Packs Nature, RPG-UI, Characters. Inspirationen und verwendeten Assets sammel ich vorerst in den folgenden Listen. Mit dem [Beta Release (v0.2)](https://github.com/lukruh/trinity/milestone/3) folgt eine Credits.md sowie eine Ingame Ansicht. #14
 
-https://opengameart.org/
-
-viel low poly teilw. sogar animiert von rpg über tiere und landschaft:
-https://opengameart.org/users/quaternius
+[OpenGameArt](https://opengameart.org/content/trinity)
+[itch.io](https://itch.io/c/658638/trinity)
 
 ## cc0
-kenney.nl naturepack, graveyard, characters, furnitures, food?
+models:
+kenney.nl: naturepack, graveyard, characters, furnitures, food?
+https://opengameart.org/users/quaternius: enemies, animals
+
 
 ## ccby
+music
 frostbite: tridentkeep 2019
 
 ## others
