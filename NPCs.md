@@ -12,4 +12,60 @@ Es gibt einen Ordner mit Skins (`assets/creatures/character/skins`) aus dem im i
 Der Dialog, beinhaltet nicht nur, was der NPC sagt, sondern auch unter welchen Umständen. Zudem beinhaltet er alle Antwortmöglichkeiten und daran geknüpfte Bedingungen und Aktionen. Um selbst einen fertigen Dialog zu erstellen, sollte man sich mit json auskennen oder sich zumindest durch diesen Artikel quälen. Andernfalls, kann auch einfach ein Issue mit dem text bzw. beschreibung der Aktionen des NPCs, dann verpacke ich das, sobald ich Zeit habe. Bitte nur, Dinge die prinzipiell bereits möglich sind. Soll der NPC etwas können, was npcs bisher nicht können, dafür bitte ein seperates issue erstellen.
 
 ## Kampf
-Wenn der NPC kämpfen können soll (unabhängig von der variable `angreifbar`). Muss ihm in Godot ein  
+Wenn der NPC kämpfen können soll (unabhängig von der variable `angreifbar`). Muss ihm in Godot ein Enemy Node zugewiesen werden.
+
+
+# Liste
+
+## Einfaches Volk
+* Gustav
+* Garan
+* Jörn
+
+## Kolonialisten
+Europäisch geprägte Namen...
+* [Nord Erney](https://github.com/lukruh/trinity/wiki/nord-erney)
+* Guidi Lancone
+* Hernan Osteone
+* Mario Calabrese
+* Olav van Olenboorg
+* Jasper Spökenkieker
+* [Sir Geldor Fuxfell](https://github.com/lukruh/trinity/wiki/sir-geldor-fuxfell)
+* [Lessandero Cassandra](https://github.com/lukruh/trinity/wiki/Lessandero-Cassandra)
+* Hilmmer Greifling
+* Baltram Liegerfeld
+
+## Piraten
+Die Piraten haben sehr unterschiedliche Namen aus vielen Ecken der Erde.
+
+* Alonzo Sturmrufer
+* Rixo Ling
+* Kareem Hari
+* Der schwarze Phillip
+* Nuno Pereira
+* Die goldene Yasmina
+* Walthaar von Ittel
+
+## Eingeborene
+
+Männliche Namen:
+* Sh'tir
+* Samjo
+* Laso
+* Ilek
+* P'tak
+* Uvklaman
+* K'stir
+* Wambo
+* Kalimba
+* Takate
+* Rumari
+* Usuthu
+* Kintau
+* Monebu
+* Shasiwatu
+
+Weibliche Namen:
+* Ji'kia
+* Loa
+* Mulga
