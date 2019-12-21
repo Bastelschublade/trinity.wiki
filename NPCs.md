@@ -24,27 +24,27 @@ Wenn der NPC kämpfen können soll (unabhängig von der variable `angreifbar`). 
 
 ## Kolonialisten
 Europäisch geprägte Namen...
-* [Nord Erney](https://github.com/lukruh/trinity/wiki/nord-erney)
-* Guidi Lancone
-* Hernan Osteone
-* Mario Calabrese
-* Olav van Olenboorg
-* Jasper Spökenkieker
-* [Sir Geldor Fuxfell](https://github.com/lukruh/trinity/wiki/sir-geldor-fuxfell)
+* [Nord Erney](https://github.com/lukruh/trinity/wiki/Nord-Erney)
+* [Guidi Lancone](https://github.com/lukruh/trinity/wiki/Guidi-Lancone)
+* [Hernan Osteone](https://github.com/lukruh/trinity/wiki/Hernan-Osteone)
+* [Mario Calabrese](https://github.com/lukruh/trinity/wiki/Mario-Calabrese)
+* [Olav van Olenboorg](https://github.com/lukruh/trinity/wiki/Olav-van-Olenboorg)
+* [Jasper Spökenkieker](https://github.com/lukruh/trinity/wiki/Jasper-Spökenkieker)
+* [Sir Geldor Fuxfell](https://github.com/lukruh/trinity/wiki/Sir-Geldor-Fuxfell)
 * [Lessandero Cassandra](https://github.com/lukruh/trinity/wiki/Lessandero-Cassandra)
-* Hilmmer Greifling
-* Baltram Liegerfeld
+* [Hilmmer Greifling](https://github.com/lukruh/trinity/wiki/Hilmer-Greifling)
+* [Baltram Liegerfeld](https://github.com/lukruh/trinity/wiki/Baltram-Liegerfeld)
 
 ## Piraten
 Die Piraten haben sehr unterschiedliche Namen aus vielen Ecken der Erde.
 
-* Alonzo Sturmrufer
-* Rixo Ling
-* Kareem Hari
-* Der schwarze Phillip
-* Nuno Pereira
-* Die goldene Yasmina
-* Walthaar von Ittel
+* [Alonzo Sturmrufer](https://github.com/lukruh/trinity/wiki/Alonzo-Sturmrufer)
+* [Rixo Ling](https://github.com/lukruh/trinity/wiki/Rixo-Ling)
+* [Kareem Hari](https://github.com/lukruh/trinity/wiki/Kareem-Hari)
+* [Der schwarze Phillip](https://github.com/lukruh/trinity/wiki/Der-schwarze-Phillip)
+* [Nuno Pereira](https://github.com/lukruh/trinity/wiki/Nuno-Pereira)
+* [Die goldene Yasmina](https://github.com/lukruh/trinity/wiki/Die-goldene-Yasmina)
+* [Walthaar von Ittel](https://github.com/lukruh/trinity/wiki/Walthaar-von-Ittel)
 
 ## Eingeborene
 
@@ -57,7 +57,7 @@ Männliche Namen:
 * Uvklaman
 * K'stir
 * Wambo
-* Kalimba
+* [Kalimba](https://github.com/lukruh/trinity/wiki/Kalimba)
 * Takate
 * Rumari
 * Usuthu
