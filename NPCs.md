@@ -45,6 +45,7 @@ Die Piraten haben sehr unterschiedliche Namen aus vielen Ecken der Erde.
 * [Nuno Pereira](https://github.com/lukruh/trinity/wiki/Nuno-Pereira)
 * [Die goldene Yasmina](https://github.com/lukruh/trinity/wiki/Die-goldene-Yasmina)
 * [Walthaar von Ittel](https://github.com/lukruh/trinity/wiki/Walthaar-von-Ittel)
+* [Klabautermann Eno](https://github.com/lukruh/trinity/wiki/Klabautermann-Eno)
 
 ## Eingeborene
 
