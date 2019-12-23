@@ -17,4 +17,4 @@ Nächste Spinne (oder eine der nächsten) dropped das Holzbein. Zurück zu Eno:
 Arrr, $Player. 
 Ich bin dir wirklich sehr dankbarrr. Jetzt kann ich endlich wieder umherwandern und Leute ausbeuten. Harrharrharr.
 
-Questbelohnung: 8000 Gunst der Piraten
+>Questbelohnung: 8000 Gunst der Piraten
