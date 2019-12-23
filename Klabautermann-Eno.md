@@ -6,7 +6,8 @@ Arrr, $Player.
 Was treibt dich in dieses tiefe Gewässer? Lust einem alten Piraten einen Gefallen zu tun?
 
 >Nö - Dialog Abbruch
-> Jarrr, was brauchst du?
+
+>Jarrr, was brauchst du?
  
 Mein Holzbein! Eine von diesen fiesen Spinnen hat vorhin mein Holzbein stibitzt! Wenn du es mir wiederbringen könntest...
 >Quest annehmen/ablehnen
