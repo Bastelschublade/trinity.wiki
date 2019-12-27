@@ -26,6 +26,8 @@ Wenn der NPC kämpfen können soll (unabhängig von der variable `angreifbar`). 
 Europäisch geprägte Namen...
 * [Nord Erney](https://github.com/lukruh/trinity/wiki/Nord-Erney)
 * [Guidi Lancone](https://github.com/lukruh/trinity/wiki/Guidi-Lancone)
+* [Holgo Lancone](https://github.com/lukruh/trinity/wiki/Holgo-Lancone)
+* [Andrea Lancone](https://github.com/lukruh/trinity/wiki/Andrea-Lancone)
 * [Hernan Osteone](https://github.com/lukruh/trinity/wiki/Hernan-Osteone)
 * [Mario Calabrese](https://github.com/lukruh/trinity/wiki/Mario-Calabrese)
 * [Olav van Olenboorg](https://github.com/lukruh/trinity/wiki/Olav-van-Olenboorg)
