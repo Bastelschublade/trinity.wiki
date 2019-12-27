@@ -24,7 +24,7 @@ Hast du schon einen Schaukelstuhl gefunden?
 
 > Ja, guck ihn dir an! Geil oder?
 
-Toll, der sieht ja bequem aus. Wusstest du, früher als ich noch klein war, saß meine Großmutter immer in einem Schaukelstuhl auf unserer Veranda... Damals waren wir noch in (Fantasieland von woaus Kolonialisiert wurde). Mit diesem Stuhl bringst du mir ein bisschen Vergangenheit nach Trinityland. Ich bin dir so dankbar. Ich werde auch meinen Söhnen (Name1, Name2) Briefe schicken und ihnen von diesem hilfsbereiten $Player berichten.
+Toll, der sieht ja bequem aus. Wusstest du, früher als ich noch klein war, saß meine Großmutter immer in einem Schaukelstuhl auf unserer Veranda... Damals waren wir noch in (Fantasieland von woaus Kolonialisiert wurde). Mit diesem Stuhl bringst du mir ein bisschen Vergangenheit nach Trinityland. Ich bin dir so dankbar. Ich werde auch meinen Kindern Hugo und Andrea Briefe schicken und ihnen von diesem hilfsbereiten $Player berichten.
 
 Für die Quest gibt es 8000 Ehre, weil Name1 und Name2 ganz dicke Fische sind und viel zu sagen haben
 
