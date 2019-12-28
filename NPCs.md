@@ -17,13 +17,12 @@ Wenn der NPC kämpfen können soll (unabhängig von der variable `angreifbar`). 
 
 # Liste
 
-## Einfaches Volk
-* Gustav
-* Garan
-* Jörn
+Einfaches Volk
+* [[Gustav-Langstiel]]
+* [[Garan-Langstiel]]
+* [[Jörn-Bootsmann]]
 
-## Kolonialisten
-Europäisch geprägte Namen...
+Kolonialisten mit europäisch geprägte Namen...  
 * [[Nord-Erney]]
 * [[Guidi-Lancone]]
 * [[Holgo-Lancone]]
@@ -40,27 +39,26 @@ Europäisch geprägte Namen...
 ## Piraten
 Die Piraten haben sehr unterschiedliche Namen aus vielen Ecken der Erde.
 
-* [Alonzo Sturmrufer](https://github.com/lukruh/trinity/wiki/Alonzo-Sturmrufer)
-* [Rixo Ling](https://github.com/lukruh/trinity/wiki/Rixo-Ling)
-* [Kareem Hari](https://github.com/lukruh/trinity/wiki/Kareem-Hari)
-* [Der schwarze Phillip](https://github.com/lukruh/trinity/wiki/Der-schwarze-Phillip)
-* [Nuno Pereira](https://github.com/lukruh/trinity/wiki/Nuno-Pereira)
-* [Die goldene Yasmina](https://github.com/lukruh/trinity/wiki/Die-goldene-Yasmina)
-* [Walthaar von Ittel](https://github.com/lukruh/trinity/wiki/Walthaar-von-Ittel)
-* [Klabautermann Eno](https://github.com/lukruh/trinity/wiki/Klabautermann-Eno)
+* [[Alonzo-Sturmrufer]]
+* [[Rixo-Ling]]
+* [[Kareem-Hari]]
+* [[Der-schwarze-Phillip]]
+* [[Nuno-Pereira]]
+* [[Die-goldene-Yasmina]]
+* [[Walthaar-von-Ittel]]
+* [[Klabautermann-Eno]]
 
-## Eingeborene
-
+Eingeborene falls gewollt..  
 Männliche Namen:
-* Sh'tir
-* Samjo
-* Laso
-* Ilek
-* P'tak
-* Uvklaman
-* K'stir
-* Wambo
-* [Kalimba](https://github.com/lukruh/trinity/wiki/Kalimba)
+* [[Sh'tir]]
+* [[Samjo]]
+* [[Laso]]
+* [[Ilek]]
+* [[P'tak]]
+* [[Uvklaman]]
+* [[K'stir]]
+* [[Wambo]]
+* [[Kalimba]]
 * Takate
 * Rumari
 * Usuthu
