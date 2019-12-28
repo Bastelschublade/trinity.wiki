@@ -1,4 +1,4 @@
-> Diese Seite erwartet ein Update mit dem nächsten Release!
+> Diese Seite erwartet eine Überarbeitung!
 
 Folgende Dinge gehören zu einem NPC und machen diesen aus, bzw. unterscheiden ihn von anderen... Dazu kann der Beispiel NPC Dummy (`assets/creatures/npcs/dummy.tscn`) geöffnet und unter dem Namen des neuen NPCs im gleichen Verzeichnis gespeichert werden.
 
