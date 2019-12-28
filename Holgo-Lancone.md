@@ -1,1 +1,1 @@
-Sohn oder Tochter von Guidi. Ist ultra heftig General und befehligt eine kleine Armee
+Sohn oder Tochter von Guidi. Ist ultra heftig General und befehligt eine kleine Armee!
