@@ -5,6 +5,8 @@
 ├ [[Dialog]]  
 ├ [[Spieler]]  
 ├ [[Gebiet]]  
+├ [[Ort]  
+├ [[Gebäude]]  
 ├ [[Quest]]  
 ├ [[Kreatur]]  
 ├ [[Kampfsystem]]  
