@@ -24,18 +24,18 @@ Wenn der NPC kämpfen können soll (unabhängig von der variable `angreifbar`). 
 
 ## Kolonialisten
 Europäisch geprägte Namen...
-* [Nord Erney](https://github.com/lukruh/trinity/wiki/Nord-Erney)
-* [Guidi Lancone](https://github.com/lukruh/trinity/wiki/Guidi-Lancone)
-* [Holgo Lancone](https://github.com/lukruh/trinity/wiki/Holgo-Lancone)
-* [Andrea Lancone](https://github.com/lukruh/trinity/wiki/Andrea-Lancone)
-* [Hernan Osteone](https://github.com/lukruh/trinity/wiki/Hernan-Osteone)
-* [Mario Calabrese](https://github.com/lukruh/trinity/wiki/Mario-Calabrese)
-* [Olav van Olenboorg](https://github.com/lukruh/trinity/wiki/Olav-van-Olenboorg)
-* [Jasper Spökenkieker](https://github.com/lukruh/trinity/wiki/Jasper-Spökenkieker)
-* [Sir Geldor Fuxfell](https://github.com/lukruh/trinity/wiki/Sir-Geldor-Fuxfell)
-* [Lessandero Cassandra](https://github.com/lukruh/trinity/wiki/Lessandero-Cassandra)
-* [Hilmmer Greifling](https://github.com/lukruh/trinity/wiki/Hilmer-Greifling)
-* [Baltram Liegerfeld](https://github.com/lukruh/trinity/wiki/Baltram-Liegerfeld)
+* [[Nord-Erney]]
+* [[Guidi-Lancone]]
+* [[Holgo-Lancone]]
+* [[Andrea-Lancone]]
+* [[Hernan-Osteone]]
+* [[Mario-Calabrese]]
+* [[Olav-van-Olenboorg]]
+* [[Jasper-Spökenkieker]]
+* [[Sir-Geldor-Fuxfell]]
+* [[Lessandero-Cassandra]]
+* [[Hilmmer-Greifling]]
+* [[Baltram-Liegerfeld]]
 
 ## Piraten
 Die Piraten haben sehr unterschiedliche Namen aus vielen Ecken der Erde.
