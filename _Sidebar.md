@@ -6,7 +6,7 @@
 ├ [[Spieler]]  
 ├ [[Gebiet]]  
 ├ [[Quest]]  
-├ [[Kampfsystem]]
+├ [[Kampfsystem]]  
 └ [[Objekt]]  
 [[Listen]]  
 ├ [[NPCs]]  
