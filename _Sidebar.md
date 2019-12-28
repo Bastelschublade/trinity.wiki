@@ -9,6 +9,7 @@
 ├ [[Karte]]  
 ├ [[Gebäude]]  
 ├ [[Quest]]  
+├ [[Gunst]]  
 ├ [[Kreatur]]  
 ├ [[Kampfsystem]]  
 └ [[Objekt]]  
