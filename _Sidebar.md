@@ -1,3 +1,4 @@
 [[Home]]  
-[[Story]]
-* [[NPCs]]
+[[Story]]  
+[[NPCs]]
+[[Items]]
