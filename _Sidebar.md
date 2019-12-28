@@ -1,3 +1,3 @@
-[[Home]]\\
+[[Home]]\n
 [[Story]]
 * [[NPCs]]
