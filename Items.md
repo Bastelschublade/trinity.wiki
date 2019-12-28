@@ -1,7 +1,7 @@
-Dies ist die Sammelstelle für bisher erstellte oder geplante Items. Für eine Anleitung zum Erstellen bzw. zum Konzept siehe [[Item]].
+Dies ist die Sammelstelle für bisher erstellte oder geplante Items. Für eine Anleitung zum Erstellen bzw. zum Konzept siehe [[Item|t]].
 
 ### Salat
-<img src="https://github.com/lukruh/trinity/tree/master/assets/items/icons/cabbage.png" align="left" height="64" width="64" >name: cabbage
+<img src="https://github.com/lukruh/trinity/raw/master/assets/items/icons/cabbage.png" align="left" height="64" width="64" >name: cabbage
 
 Vom Salat bekommt man keine Muskeln, aber wenigstens, hat man etwas zu knabbern solange er noch knackig ist.
 
