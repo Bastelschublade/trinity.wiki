@@ -6,6 +6,7 @@
 ├ [[Spieler]]  
 ├ [[Gebiet]]  
 ├ [[Ort]]  
+├ [[Karte]]  
 ├ [[Gebäude]]  
 ├ [[Quest]]  
 ├ [[Kreatur]]  
