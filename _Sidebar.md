@@ -6,7 +6,7 @@
 ├ [[Spieler]]  
 ├ [[Gebiet]]  
 ├ [[Quest]]  
-└ [[Model]]  
+└ [[Objekt]]  
 [[Listen]]  
 ├ [[NPCs]]  
 ├ [[Items]]  
