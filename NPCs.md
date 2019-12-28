@@ -2,9 +2,9 @@
 
 
 Einfaches Volk
-* [[Gustav-Langstiel]]
-* [[Garan-Langstiel]]
-* [[Jörn-Bootsmann]]
+* [[Gustav Langstiel]]
+* [[Garan Langstiel]]
+* [[Jörn Bootsmann]]
 
 Kolonialisten mit europäisch geprägte Namen...  
 * [[Nord Erney]]
