@@ -22,9 +22,6 @@ Bisherige Typen:
 * `Weapon`  ergänzt automatisch Equip (Vererbung)
 * `Quest` noch nicht implementiert
 
-## Itemliste:
-cabbage, dice, key, pumpkinlantern, strawberry, wheat, carrot, oninon, sword, club, pumpkin
-
 
 ## Items Erstellen:
 Die wesentlichen Schritte zur Erstellung eines nicht animierten Items werden im folgenden kurz Anhand eines Beispiels gezeigt. GGf. können Schritte übersprungen werden, wenn zB schon ein Modell vorliegt, oder sich das Item aus anderen bereits vorhandenen Assets zusammensetzt (zB Blumenstrauß oder Obstkiste):
