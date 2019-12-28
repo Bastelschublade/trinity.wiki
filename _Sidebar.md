@@ -5,7 +5,7 @@
 ├ [[Dialog]]  
 ├ [[Spieler]]  
 ├ [[Gebiet]]  
-├ [[Ort]  
+├ [[Ort]]  
 ├ [[Gebäude]]  
 ├ [[Quest]]  
 ├ [[Kreatur]]  
