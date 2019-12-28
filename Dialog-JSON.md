@@ -1,3 +1,5 @@
+> Diese Seite erwartet eine Überarbeitung!
+
 Jedem NPC wird maximal ein Dialog zugeordnet, der zu Spielbeginn oder bei NPC spawn, aus einer JSON Datei geladen wird. Dieser Artikel beschreibt wie diese Datei aufgebaut wird:
 
 ## Unterteilung in views
